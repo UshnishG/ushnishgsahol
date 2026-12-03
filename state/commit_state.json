@@ -1,20 +1,20 @@
 {
-  "current_day": "2026-12-02",
-  "streak_days_completed": 0,
+  "current_day": "2026-12-03",
+  "streak_days_completed": 1,
   "target_streak_days": 4,
   "gap_days_remaining": 0,
   "today_active": true,
   "today_slots": [
-    "02:37",
-    "08:37",
-    "10:07",
-    "12:07",
-    "12:52",
-    "15:07",
-    "16:07",
-    "18:22",
-    "20:07",
-    "21:52"
+    "03:07",
+    "04:07",
+    "04:22",
+    "07:52",
+    "09:52",
+    "12:37",
+    "13:37",
+    "14:22",
+    "15:22",
+    "18:37"
   ],
   "today_done_slots": []
 }
